@@ -1,0 +1,15 @@
+{
+  "npmName": "dextrous-finance-rwa-markets",
+  "pluginId": "dextrous-finance-rwa-markets",
+  "repoUrl": "https://github.com/dextrousfinance/dextrous-finance-rwa-markets",
+  "tags": [
+    "Widget",
+    "Trading",
+    "UI"
+  ],
+  "storybookUrl": null,
+  "storybookTooltip": null,
+  "usagePrompt": "Adds an RWA markets explorer below the desktop trading layout: live-priced cards for all real-world-asset perpetuals (US stocks, indices, forex, commodities) with 24h change, market-hours open/closed status, category filters, and one-click links to each market.",
+  "createdAt": "2026-07-09T19:53:59.995Z",
+  "updatedAt": "2026-07-09T19:53:59.995Z"
+}
